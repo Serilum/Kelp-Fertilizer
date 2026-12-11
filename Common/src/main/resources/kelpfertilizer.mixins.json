@@ -4,13 +4,11 @@
   "package": "com.serilum.kelpfertilizer.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [
-
+    "DispenserBlockMixin"
   ],
   "client": [
-  
   ],
   "server": [
-
   ],
   "injectors": {
     "defaultRequire": 1

@@ -1,8 +1,8 @@
 package com.serilum.kelpfertilizer;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
-import com.natamus.collective.fabric.callbacks.CollectiveBlockEvents;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
+import com.serilum.collective.fabric.callbacks.CollectiveBlockEvents;
 import com.serilum.kelpfertilizer.events.KelpEvent;
 import com.serilum.kelpfertilizer.util.Reference;
 import net.fabricmc.api.ModInitializer;
@@ -29,8 +29,8 @@ public class ModFabric implements ModInitializer {
 	}
 
 	private void loadEvents() {
-		CollectiveBlockEvents.BLOCK_RIGHT_CLICK.register((Level world, Player player, InteractionHand hand, BlockPos pos, BlockHitResult hitVec) -> {
-			return KelpEvent.onKelpUse(world, player, hand, pos, hitVec);
+		CollectiveBlockEvents.BLOCK_RIGHT_CLICK.register((Level level, Player player, InteractionHand hand, BlockPos pos, BlockHitResult hitVec) -> {
+			return KelpEvent.onKelpUse(level, player, hand, pos, hitVec);
 		});
 	}
 

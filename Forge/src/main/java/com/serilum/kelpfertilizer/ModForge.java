@@ -1,7 +1,7 @@
 package com.serilum.kelpfertilizer;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.kelpfertilizer.forge.events.ForgeKelpEvent;
 import com.serilum.kelpfertilizer.util.Reference;
 import net.minecraftforge.eventbus.api.bus.BusGroup;
