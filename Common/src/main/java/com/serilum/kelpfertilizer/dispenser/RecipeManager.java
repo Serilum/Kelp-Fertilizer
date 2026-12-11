@@ -1,5 +1,6 @@
 package com.serilum.kelpfertilizer.dispenser;
 
+import com.serilum.kelpfertilizer.data.Constants;
 import com.serilum.kelpfertilizer.util.Reference;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.DispenserBlock;
@@ -10,7 +11,7 @@ public class RecipeManager {
 			DispenserBlock.registerBehavior(Items.KELP, new BehaviourKelpDispenser(Items.KELP));
 		}
 		catch (ArrayIndexOutOfBoundsException ex) {
-			System.out.println("[" + Reference.NAME + "] Something went wrong when adding the kelp behaviour to dispensers.");
+			Constants.logger.warn("[" + Reference.NAME + "] Something went wrong when adding the kelp behaviour to dispensers.");
 		}
 	}
 }

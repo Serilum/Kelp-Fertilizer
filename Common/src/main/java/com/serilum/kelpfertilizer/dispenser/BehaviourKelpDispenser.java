@@ -9,6 +9,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.DispenserBlock;
+import net.minecraft.world.level.block.LevelEvent;
 import net.minecraft.world.level.block.state.BlockState;
 import org.jetbrains.annotations.NotNull;
 
@@ -20,9 +21,10 @@ public class BehaviourKelpDispenser implements DispenseItemBehavior {
 	}
 
 	@Override
+	@SuppressWarnings("deprecation")
 	public @NotNull ItemStack dispense(BlockSource source, @NotNull ItemStack itemstack) {
-		Level world = source.level();
-		if (world.isClientSide) {
+		Level level = source.level();
+		if (level.isClientSide) {
 			return itemstack;
 		}
 		
@@ -31,8 +33,8 @@ public class BehaviourKelpDispenser implements DispenseItemBehavior {
 		Direction facing = state.getValue(DispenserBlock.FACING);
 		BlockPos facepos = pos.relative(facing);
 		
-		if (BoneMealItem.growCrop(itemstack, world, facepos)) {
-			world.levelEvent(2005, facepos, 0);
+		if (BoneMealItem.growCrop(itemstack, level, facepos)) {
+			level.levelEvent(LevelEvent.PARTICLES_AND_SOUND_PLANT_GROWTH, facepos, 15);
 		}
 		
 		return itemstack;
