@@ -34,7 +34,7 @@ public class BehaviourKelpDispenser implements DispenseItemBehavior {
 		BlockPos facepos = pos.relative(facing);
 		
 		if (BoneMealItem.growCrop(itemstack, level, facepos)) {
-			level.levelEvent(LevelEvent.PARTICLES_PLANT_GROWTH, facepos, 0);
+			level.levelEvent(LevelEvent.PARTICLES_AND_SOUND_PLANT_GROWTH, facepos, 15);
 		}
 		
 		return itemstack;

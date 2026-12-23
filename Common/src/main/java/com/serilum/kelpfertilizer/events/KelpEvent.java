@@ -31,7 +31,7 @@ public class KelpEvent {
 		}
 
 		if (CropFunctions.applyBonemeal(itemstack, level, pos, player)) {
-			level.levelEvent(LevelEvent.PARTICLES_PLANT_GROWTH, pos, 0);
+			level.levelEvent(LevelEvent.PARTICLES_AND_SOUND_PLANT_GROWTH, pos, 15);
 			player.swing(hand);
 			return true;
 		}

@@ -6,7 +6,7 @@ logoFile="icon.png"
 
 [[mods]]
 modId="kelpfertilizer"
-version="3.6"
+version="3.7"
 displayName="Kelp Fertilizer"
 displayURL="https://serilum.com/mod/kelp-fertilizer"
 authors="Serilum"
@@ -14,7 +14,7 @@ description='''Kelp seaweed has a cell structure that filters sea water for rich
 '''
 credits='''Thank you very much to my Membership sponsors for supporting the development of this mod:  
 
-aternosorg, Cherriesaurus, Linda Jansen, MWS, Tyler Behl   
+aternosorg, Cherriesaurus, Linda Jansen, losivart, MWS, Tyler Behl   
 
 If you would like to contribute too, check out https://serilum.com/donate Appreciate it! <3   
 '''
@@ -23,7 +23,7 @@ If you would like to contribute too, check out https://serilum.com/donate Apprec
     modId="collective"
     type="required"
     mandatory=true
-    versionRange="[8.92,)"
+    versionRange="[9.8,)"
     ordering="NONE"
     side="BOTH"
 
